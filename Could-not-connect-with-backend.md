@@ -1,5 +1,5 @@
 # Troubleshoot guide
-If you are getting the "Could not connect with backend" error like in the screenshot below, then it's very likely that during the python installation something went wrong. This doesn't mean necessarily that you did something wrong, but fortunately for you it's an easy fix.
+If you are getting the `Could not connect with backend` error like in the screenshot below, then it's very likely that during the python installation something went wrong. This doesn't mean necessarily that you did something wrong, but fortunately for you it's an easy fix.
 
 ![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/c081f6cd-9674-4b92-8d9b-1a2dc369f552)
 
