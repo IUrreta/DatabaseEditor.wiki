@@ -64,7 +64,7 @@ If you didn't get this output and you got something similar to:
 
 Then my only advice is to reinstall Python and triple check that you follow my instructions on the installer that I mentioned earlier.
 
-If you got the expecte output, then, paste and run the following command:
+If you got the expected output, then, paste and run the following command:
 
 `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
 
