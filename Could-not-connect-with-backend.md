@@ -16,7 +16,7 @@ Then try to run the tool again when the installation is completed. If the issue 
 
 If you get an error that reads something like:
  
-`py' is not recognized as an internal or external command`
+`'py' is not recognized as an internal or external command`
 
 Then probably something went wrong during the installation again. You can try opening the `launch.bat` in any text  editor and change every `py`for a `python`
 
