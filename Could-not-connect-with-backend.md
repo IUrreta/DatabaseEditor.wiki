@@ -7,7 +7,7 @@ If you are getting the `Could not connect with backend` error like in the screen
 
 First of all, I would recommend to uninstall any version of Python you have installed and downlaod the LATEST one from here: https://www.python.org/downloads/
 
-Now, when opening the installer you HAVE TO MAKE SURE TO **CHECK THE BOX THAT SAYS "Add Python.exe to PATH" AND SELECT THE INSTALLATION THAT READS BELOW "INCLUDES IDLE, PIP AND DOCUMENTATION"** (both marked in red in the screenshots below)
+Now, when opening the installer you HAVE TO MAKE SURE TO **CHECK THE BOX THAT SAYS "Add Python.exe to PATH" AND SELECT THE INSTALLATION THAT READS BELOW "Includes IDLE, pip and documentation"** (both marked in red in the screenshots below)
 
 
 ![python1](https://github.com/IUrreta/DatabaseEditor/assets/95303008/db8eb3eb-c152-4720-a681-e5d84648fc0a)
