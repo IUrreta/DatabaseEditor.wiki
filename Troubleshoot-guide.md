@@ -1,7 +1,7 @@
-# Could not connect with backend
+# I get the "Could not connect with backend" error
 If you are getting the `Could not connect with backend` error like in the screenshot below, then it's very likely that during the python installation something went wrong. This doesn't mean necessarily that you did something wrong, but fortunately for you it's an easy fix.
 
-![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/c081f6cd-9674-4b92-8d9b-1a2dc369f552)
+![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/d6f4ac79-8c55-4100-9c34-e0e3a45c7bc5)
 
 ### Reinstalling Python ###
 
@@ -73,3 +73,23 @@ And finally paste and run this command:
 `python get-pip.py`
 
 This should have installed `pip` and you now should be able to run the tool with no issues. Enjoy!
+
+# I don't get any error but my saves don't show up in the tool
+
+In this case, you should see that the tool is `Connected` either by the notification sayin `Connected succesfuly` or the green dot with the word `Connected`on the bottom right hand corner of the tool, but no saves are shown when hitting the save selector. It should look something like this:
+![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/800e6aa9-131b-40d2-ad38-06f21c8133a5)
+
+This is very simple, either you dropped a steam_autocloud.vdf into the folder and you went throught the wrong path to look for the saved games or you dropped the .sav files in another folder. 
+
+Remember, the correct path to the savedgames is `C:\Users\XXX\AppData\Local\F1Manager23\Saved\SaveGames` **MAKE SURE YOU FOLLOW THE APPDATA PATH**, if you go to your usual `Program Files/Steam/steamapps/commmon/F1 Manager 23/...` you **WON'T FIND ANY .sav FILES**
+
+Then, just copy and paste the .sav files you want to edit in the `Database Editor` folder, the same one as where the `run.vbs` file is located. Just like `save0.sav` in the image: 
+![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/3f033967-8906-439f-8693-083b7faa0220)
+
+# I can make changes in the tool but they don't transfer into the game
+
+This is also very simple: if you don't see the `Something went wrong. Please restart the tool` error like in the next picture, it is **HIGLY UNLIKELY** tha the tool will not have saved your changes.
+
+![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/85b41262-c17d-424a-a90e-ee2902c6e579)
+
+Whenever you see a notification on the top right hand side corner of the tool saying that `Something went succesfuly` it means that is saved. Driver transfers don't need any `Save changes` button to be pressed, while Stat, calendar and performance editing does. If the changes don't tansfer into the game it's one of two things: Either you didn't paste back the save file you just edited back into your `SavedGames` folder, or you loaded up the wrong save file int he game.
