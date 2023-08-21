@@ -1,6 +1,7 @@
+
+
 # Windows Installation
-From 1.5.0, the Database Editor no longer needs python to be up and running! Meaning you will noly need [NodeJS](https://nodejs.org/en/download) to run the
-Database Editor.
+From 1.5.0, the Database Editor no longer needs python to be up and running! Meaning you will noly need [NodeJS](https://nodejs.org/en/download) to run the Database Editor. 
 
 ## Git installation (recommended) 
 1. Downlload [NodeJS](https://nodejs.org/en/download) and run the installer
@@ -30,3 +31,12 @@ For this isntallation, everything will be done ina  Terminal (Command box), and 
 1. Download NodeJS, git and python (the method for this will vary depending on your system, python should be installed by default on MacOS)
 2. Copy and paste this command in the Command Box: `git clone https://github.com/IUrreta/DatabaseEditor.git -b release` and press `Enter`
 3. Execute the `launch.sh` (Note: If the file doesn't have executiion permissions run this command before: `chmod +x launch.sh) with `./launch.sh`
+
+
+# Set-up
+
+Once you have installed with any of the methods, you will have to copy adn paste your Save Files into the `Database Editor` folder, in order for the tool to detect them. Your saves will be located in: `C:\Users\XXX\AppData\Local\F1Manager23\Saved\SaveGames` where `XXX` is your username. If the `AppData` folder does not appear go to `View > Show` in the `Windows Explorer` and then click on `Hidden elements`.
+
+⚠️⚠️⚠️**MAKE SURE TO DO A BACKUP OF YOUR SAVE FILE BEFORE EDITING. THE TOOL WILL AUTOMATICALLY DO ONE (located in the `backup` folder) JUST IN CASE BUT I CAN NOT ASSURE YOU THAT THIS BACKUP WILL BE IN A FUNCTIONAL STATE**⚠️⚠️⚠️
+
+Once you are done editing your save, **YOU HAVE TO PASTE BACK YOUR SAVES INTO THE SaveGames FOLDER YOU COPIED THEM FROM**, if not, your changes will not be seen in game.
