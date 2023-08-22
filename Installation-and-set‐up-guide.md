@@ -19,6 +19,8 @@ The Command Prompt should something like this
 6. You should have a `Database Editor` folder inside the folder you just created, open it.
 7. Click `run.vbs` and the tool should open for you (Note: the .vbs extension may not show up in your Winwows Explorer, in that case the file you're looking for will be named just `run`, but don't worry, it's the same)
 
+[Video tutorial](https://www.youtube.com/watch?v=1N9s4pPegfk) of how to go the git installation (3 minutes long)
+
 ## Zip installation (discouraged)
 1. Downlload [NodeJS](https://nodejs.org/en/download) and run the installer
 2. Go into the [Releases](https://github.com/IUrreta/DatabaseEditor/releases) tab and select `Source code(.zip)` from the **LATEST** release
