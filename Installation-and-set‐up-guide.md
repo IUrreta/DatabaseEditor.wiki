@@ -1,7 +1,7 @@
 
 
 # Windows Installation
-From 1.5.0, the Database Editor no longer needs python to be up and running! Meaning you will noly need [NodeJS](https://nodejs.org/en/download) to run the Database Editor. 
+There are two options: Install with git (**RECOMMENDED** for easy updating) or installing through the .zip (**DISCOURAGED**)
 
 ## Git installation (recommended) 
 1. Download [NodeJS](https://nodejs.org/en/download) and run the installer
