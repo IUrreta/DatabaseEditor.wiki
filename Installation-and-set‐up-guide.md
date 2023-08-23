@@ -29,6 +29,8 @@ The Command Prompt should something like this
 4. Extract the `.zip` using `WinRar` or `7-zip`
 5. Go into the `Database Editor-x.x.x` folder and click `run.vbs` (Note: the x.x.x will indicate the version you have downloaded)
 
+[Video guide](https://www.youtube.com/watch?v=5BjV3vFMxd4)
+
 # Linux/MacOS Installation
 For this isntallation, everything will be done ina  Terminal (Command box), and Python will be needed
 
