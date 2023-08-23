@@ -20,7 +20,7 @@ The Command Prompt should something like this
 7. You should have a `Database Editor` folder inside the folder you just created, open it.
 8. Click `run.vbs` and the tool should open for you (Note: the .vbs extension may not show up in your Winwows Explorer, in that case the file you're looking for will be named just `run`, but don't worry, it's the same)
 
-[Video tutorial](https://www.youtube.com/watch?v=1N9s4pPegfk) of how to go the git installation (3 minutes long)
+[Video tutorial](https://www.youtube.com/watch?v=ashrVev0KFY) of how to go the git installation (3 minutes long)
 
 ## Zip installation (discouraged)
 1. Download [NodeJS](https://nodejs.org/en/download) and run the installer
