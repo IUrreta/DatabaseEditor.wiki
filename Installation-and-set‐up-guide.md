@@ -9,7 +9,8 @@ There are two options: Install with git (**RECOMMENDED** for easy updating) or i
 5. Open the folder you just created and write in the "Address bar" at the top `cmd`, and press `Enter`
 ![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/e0f8b123-0557-4783-a2dd-242eb12e7718)
 6. Once the black box appears (Command prompt), copy and paste this command:
- `git clone https://github.com/IUrreta/DatabaseEditor.git -b release` and press
+
+`git clone https://github.com/IUrreta/DatabaseEditor.git -b release` and press
 `Enter`
 
 The Command Prompt should something like this
