@@ -1,5 +1,3 @@
-
-
 # Windows Installation
 There are two options: Install with git (**RECOMMENDED** for easy updating) or installing through the .zip (**DISCOURAGED**)
 
