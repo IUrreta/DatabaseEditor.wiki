@@ -46,7 +46,9 @@ If, on the other hand (which is still very strange if you selected both options 
 
 `ModuleNotFoundError: No module named 'websockets'`
 
-This means that your system doesn't recognize the `pip` command. `pip` is a tool necessary for installing a library that doesn't come installed by default with Python. We'll try to manually install `pip now`.
+or something similar to `no module named pip`
+
+This means that your system doesn't recognize the `pip` command. `pip` is a tool necessary for installing a library that doesn't come installed by default with Python. We'll try to manually install `pip` now.
  
 Open a command prompt. This can be done typing in the `Search bar` windows `cmd`.
 
