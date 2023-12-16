@@ -2,6 +2,9 @@
 
 If you're still on the 1.3 or any previous version, only the old method for updating will still work:
 
+>[!TIP]
+> If you tried to update automatically but it failed, you can also update it this way
+
 If installed through git, just go into your Database Editor folder, and type in the "Address bar" `cmd`, just like this: ![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/87cb051c-73fa-4590-8b7a-184058cfd0c1)
 
 and then press `Enter`. When the command prompt opens up, copy and paste this commmand: `git pull`
