@@ -74,7 +74,19 @@ And finally paste and run this command:
 
 `python get-pip.py`
 
-This should have installed `pip` and you now should be able to run the tool with no issues. Enjoy!
+This should have installed `pip` and you now should be able to run the tool with no issues.
+
+## This didn't fix my issue, what can I do?
+
+If all the previously mentioned steps didn't work, I would recommend trying to install Python from the Microsoft store as this has helped many people. 
+If this doesn't work for you, I have no more solutions to offer :(
+
+# I see the tool too zoomed in, I can't see the bottom teams like Alpha Tauri or Williams!
+
+If this is your case and you see something similar to the picture above, please search in the windows search bar `Screen configuration` and then in `Scale` turn it down to 125% or 100%. Recommended resolution is 1920x1080
+
+![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/c7af708b-2abc-4023-81ac-121b33072b34)
+
 
 # I don't get any error but my saves don't show up in the tool
 
