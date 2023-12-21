@@ -83,6 +83,9 @@ If this doesn't work for you, I have no more solutions to offer :(
 
 # I see the tool too zoomed in, I can't see the bottom teams like Alpha Tauri or Williams!
 
+![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/05654132-6eff-49ce-b3b8-c4602b4ee3f3)
+
+
 If this is your case and you see something similar to the picture above, please search in the windows search bar `Screen configuration` and then in `Scale` turn it down to 125% or 100%. Recommended resolution is 1920x1080
 
 ![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/c7af708b-2abc-4023-81ac-121b33072b34)
