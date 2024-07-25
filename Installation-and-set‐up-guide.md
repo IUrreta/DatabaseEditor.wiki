@@ -18,7 +18,7 @@ The Command Prompt should something like this
 ![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/5fa0385c-d757-4c11-b2b9-5367794f5629)
 
 7. You should have a `Database Editor` folder inside the folder you just created, open it.
-8. Click `run.vbs` and the tool should open for you (Note: the .vbs extension may not show up in your Winwows Explorer, in that case the file you're looking for will be named just `run`, but don't worry, it's the same)
+8. Click `run.bat` and the tool should open for you (Note: the .bat extension may not show up in your Winwows Explorer, in that case the file you're looking for will be named just `run`, but don't worry, it's the same)
 
 [Video tutorial](https://www.youtube.com/watch?v=ashrVev0KFY) of how to go the git installation (3 minutes long)
 
@@ -27,7 +27,7 @@ The Command Prompt should something like this
 2. Download [Python](https://www.python.org/downloads/) and run the installer (**MAKE SURE TO TICK THE BOX THAT READS "Add Python to PATH"**
 3. Go into the [Releases](https://github.com/IUrreta/DatabaseEditor/releases) tab and select `Source code(.zip)` from the **LATEST** release
 4. Extract the `.zip` using `WinRar` or `7-zip`
-5. Go into the `Database Editor-x.x.x` folder and click `run.vbs` (Note: the x.x.x will indicate the version you have downloaded)
+5. Go into the `Database Editor-x.x.x` folder and click `run.bat` (Note: the x.x.x will indicate the version you have downloaded)
 
 [Video guide](https://www.youtube.com/watch?v=5BjV3vFMxd4)
 
