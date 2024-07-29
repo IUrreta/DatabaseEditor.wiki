@@ -1,11 +1,15 @@
 # I get the "Could not connect with backend" error
 If you are getting the `Could not connect with backend` error like in the screenshot below, then it's very likely that during the python installation something went wrong. This doesn't mean necessarily that you did something wrong, but fortunately for you it's an easy fix.
 
-![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/d6f4ac79-8c55-4100-9c34-e0e3a45c7bc5)
+![image](https://github.com/user-attachments/assets/6a6f50e1-e953-44f6-9942-f18205b20534)
 
-### Reinstalling Python ###
+## Easiest quick fix: Install python through Microsoft store
 
-First of all, I would recommend to uninstall any version of Python you have installed and downlaod the LATEST one from here: https://www.python.org/downloads/
+The thing that has helped the most people and in the easiest way is just to **look for the latest python on the Microsoft store and download it**. It should be straight forward and do everything for you.
+
+## Reinstalling Python
+
+If the previous solution didn't work, I would recommend to uninstall any version of Python you have installed and downlaod the LATEST one from here: https://www.python.org/downloads/
 
 Now, when opening the installer you HAVE TO MAKE SURE TO **CHECK THE BOX THAT SAYS "Add Python.exe to PATH" AND SELECT THE INSTALLATION THAT READS BELOW "Includes IDLE, pip and documentation"** (both marked in red in the screenshots below)
 
@@ -30,7 +34,7 @@ Then try to search for a guide to add python to PATH enviormental variables.
 
 However, it is very strange that if you installed python selecting the two options that were marked in red in the screenshot you still got any of the previous 2 errors.
 
-### Installing pip manually ###
+## Installing pip manually
 
 If, on the other hand (which is still very strange if you selected both options marked in red) you get a similar error to this:
 
@@ -76,10 +80,6 @@ And finally paste and run this command:
 
 This should have installed `pip` and you now should be able to run the tool with no issues.
 
-## This didn't fix my issue, what can I do?
-
-If all the previously mentioned steps didn't work, I would recommend trying to install Python from the Microsoft store as this has helped many people. 
-If this doesn't work for you, I have no more solutions to offer :(
 
 # I see the tool too zoomed in, I can't see the bottom teams like Alpha Tauri or Williams!
 
@@ -90,23 +90,22 @@ If this is your case and you see something similar to the picture above, please 
 
 ![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/c7af708b-2abc-4023-81ac-121b33072b34)
 
-
 # I don't get any error but my saves don't show up in the tool
 
 In this case, you should see that the tool is `Connected` either by the notification sayin `Connected succesfuly` or the green dot with the word `Connected`on the bottom right hand corner of the tool, but no saves are shown when hitting the save selector. It should look something like this:
-![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/800e6aa9-131b-40d2-ad38-06f21c8133a5)
+![image](https://github.com/user-attachments/assets/752d105b-f0dd-415e-8ab4-992238a6864a)
 
 This is very simple, either you dropped a steam_autocloud.vdf into the folder and you went throught the wrong path to look for the saved games or you dropped the .sav files in another folder. 
 
-Remember, the correct path to the savedgames is `C:\Users\XXX\AppData\Local\F1Manager23\Saved\SaveGames` **MAKE SURE YOU FOLLOW THE APPDATA PATH**, if you go to your usual `Program Files/Steam/steamapps/commmon/F1 Manager 23/...` you **WON'T FIND ANY .sav FILES**
+Remember, the correct path to the savedgames is `C:\Users\XXX\AppData\Local\F1Manager24\Saved\SaveGames` **MAKE SURE YOU FOLLOW THE APPDATA PATH**, if you go to your usual `Program Files/Steam/steamapps/commmon/F1 Manager 24/...` you **WON'T FIND ANY .sav FILES**
 
-Then, just copy and paste the .sav files you want to edit in the `Database Editor` folder, the same one as where the `run.vbs` file is located. Just like `save0.sav` in the image: 
-![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/3f033967-8906-439f-8693-083b7faa0220)
+Then, just copy and paste the .sav files you want to edit in the `Database Editor` folder, the same one as where the `run.bat` file is located. Just like `save1.sav` in the image: 
+![image](https://github.com/user-attachments/assets/977d044b-bfc0-4779-ab56-d3172030bf23)
 
 # I can make changes in the tool but they don't transfer into the game
 
-This is also very simple: if you don't see the `Something went wrong. Please restart the tool` error like in the next picture, it is **HIGLY UNLIKELY** tha the tool will not have saved your changes.
+This is also very simple: if you don't see the `Something went wrong. Please restart the tool` error like in the next picture, it is **HIGLY UNLIKELY** that the tool will not have saved your changes.
 
-![image](https://github.com/IUrreta/DatabaseEditor/assets/95303008/85b41262-c17d-424a-a90e-ee2902c6e579)
+![image](https://github.com/user-attachments/assets/af0c3603-a67e-4bb8-8d16-16212118071d)
 
 Whenever you see a notification on the top right hand side corner of the tool saying that `Something went succesfuly` it means that is saved. Driver transfers don't need any `Save changes` button to be pressed, while Stat, calendar and performance editing does. If the changes don't tansfer into the game it's one of two things: Either you didn't paste back the save file you just edited back into your `SavedGames` folder, or you loaded up the wrong save file int he game.
