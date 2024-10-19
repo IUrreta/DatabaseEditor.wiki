@@ -3,7 +3,7 @@ There are two options: Install with git (**RECOMMENDED** for easy updating) or i
 
 ## Git installation (recommended) 
 1. Download [NodeJS](https://nodejs.org/en/download) and run the installer
-2. Download [Python](https://www.python.org/downloads/) and run the installer (**MAKE SURE TO TICK THE BOX THAT READS "Add Python to PATH"**)
+2. Download [Python](https://www.python.org/downloads/) (**NOT 3.13**) and run the installer (**MAKE SURE TO TICK THE BOX THAT READS "Add Python to PATH"**)
 3. Donwload [git](https://gitforwindows.org/) and run the installer
 4. Create any folder **OUTSIDE ANY WINDOWS CONTRROLLED FOLDER** (Program Files, System32 etc.), your desktop for example is a good place, but feel free to choose other places.
 5. Open the folder you just created and write in the "Address bar" at the top `cmd`, and press `Enter`
