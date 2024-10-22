@@ -1,3 +1,20 @@
+# I get a python error while launching the app
+If your error looks something like this:
+```
+Preparing metadata (pyproject.toml) ... error
+error: subprocess-exited-with-error
+
+× Preparing metadata (pyproject.toml) did not run successfully.
+│ exit code: 1
+╰─> [45 lines of output]
+Partial import of sklearn during the build process.
+```
+
+This should be because you have Python **3.13** installed. This is an error out of my control and onlyn happens with the newer versions of Python.
+Other users have managed to solve this issue by uninstalling Python **3.13** and installing Python **3.11, 3.10, or even 3.12** (I myself use **3.12**).
+
+Make sure that after you unisntall **3.13** and install any ot eh above mentiones versions, you **RESTARTM YOUR PC**
+
 # I get the "Could not connect with backend" error
 If you are getting the `Could not connect with backend` error like in the screenshot below, then it's very likely that during the python installation something went wrong. This doesn't mean necessarily that you did something wrong, but fortunately for you it's an easy fix.
 
